@@ -308,7 +308,7 @@ function Hero() {
                 backgroundImage: "linear-gradient(135deg, #a78bfa 0%, #60a5fa 50%, #22d3ee 100%)",
               }}
             >
-              Sandhya Rajput
+              Sandhya Lodhi
             </span>
           </h1>
 
