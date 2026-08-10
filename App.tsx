@@ -653,7 +653,7 @@ const ALL_TECHS = [
   "HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js",
   "Tailwind CSS", "Bootstrap", "Node.js", "Express.js", "MongoDB",
   "Mongoose", "REST APIs", "JWT", "LangChain", "Google Gemini API",
-  "RAG", "Pinecone", "Docker", "AWS", "Git", "GitHub", "Postman", "C++",
+  "RAG", "Pinecone", "Docker", "AWS", "Git", "GitHub", "Postman", "C++","Redis","kafka"
 ];
 
 function Skills() {
