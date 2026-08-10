@@ -308,7 +308,7 @@ function Hero() {
                 backgroundImage: "linear-gradient(135deg, #a78bfa 0%, #60a5fa 50%, #22d3ee 100%)",
               }}
             >
-              Sandhya Rajput
+              Sandhya Lodhi
             </span>
           </h1>
 
@@ -1224,7 +1224,7 @@ function Footer() {
 
         <p className="text-sm text-muted-foreground">
           Designed & built with ♥ by{" "}
-          <span className="text-purple-400 font-semibold">Sandhya Rajput</span>
+          <span className="text-purple-400 font-semibold">Sandhya Lodhi</span>
           {" · "}
           {new Date().getFullYear()}
         </p>
