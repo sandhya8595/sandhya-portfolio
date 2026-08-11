@@ -24,6 +24,7 @@ import {
   Briefcase,
   GraduationCap,
   Zap,
+  Phone,
 } from "lucide-react";
 
 // ── Typing Animation ──────────────────────────────────────────
@@ -415,7 +416,7 @@ function Hero() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-2 border-black/10 dark:border-white/10 shadow-2xl">
               <img
                 src="/profile.jpg"
-                alt="Sandhya Rajput — Full Stack Developer & AI Engineer"
+                alt="Sandhya Lodhi — Full Stack Developer & AI Engineer"
                 className="w-full h-full object-cover"
                 style={{ objectPosition: "center 30%" }}
               />
@@ -499,7 +500,7 @@ const ABOUT_CARDS = [
   {
     icon: TrendingUp,
     title: "Continuous Learning",
-    desc: "Always exploring emerging tech — cloud architecture, AI research, developer tooling. HackerRank 5★ certified.",
+    desc: "Always exploring emerging tech — cloud architecture, AI research, developer tooling. Achieved a 4★ rating on HackerRank.",
     iconBg: "bg-violet-500/20 border-violet-500/30",
     iconColor: "text-violet-400",
     cardBorder: "border-violet-500/15 hover:border-violet-500/35",
@@ -599,61 +600,60 @@ const SKILL_CATEGORIES = [
     borderClass: "border-purple-500/15",
     labelClass: "text-purple-400",
     skills: [
-      { name: "HTML5", level: 95 },
-      { name: "CSS3", level: 92 },
+      { name: "HTML & CSS", level: 95 },
       { name: "JavaScript", level: 90 },
-      { name: "React", level: 88 },
-      { name: "Next.js", level: 85 },
-      { name: "Tailwind CSS", level: 92 },
+      { name: "React.js", level: 88 },
+      { name: "Redux", level: 82 },
       { name: "Bootstrap", level: 80 },
     ],
   },
   {
-    name: "Backend",
+    name: "Backend & Database",
     barGradient: "linear-gradient(90deg, #3b82f6, #60a5fa)",
     borderClass: "border-blue-500/15",
     labelClass: "text-blue-400",
     skills: [
-      { name: "Node.js", level: 85 },
-      { name: "Express.js", level: 83 },
-      { name: "MongoDB", level: 82 },
-      { name: "Mongoose", level: 80 },
-      { name: "REST APIs", level: 88 },
-      { name: "JWT Auth", level: 84 },
+      { name: "Node.js & Express.js", level: 85 },
+      { name: "MongoDB & Mongoose", level: 82 },
+      { name: "RESTful APIs", level: 88 },
+      { name: "Socket.IO", level: 80 },
+      { name: "Redis & Apache Kafka", level: 75 },
     ],
   },
   {
-    name: "Generative AI",
+    name: "Generative AI & LLMs",
     barGradient: "linear-gradient(90deg, #06b6d4, #22d3ee)",
     borderClass: "border-cyan-500/15",
     labelClass: "text-cyan-400",
     skills: [
       { name: "LangChain", level: 82 },
       { name: "Google Gemini API", level: 85 },
-      { name: "RAG Pipelines", level: 80 },
-      { name: "Pinecone", level: 76 },
+      { name: "RAG & Agentic AI", level: 80 },
+      { name: "Pinecone & Embeddings", level: 78 },
     ],
   },
   {
-    name: "DevOps & Tools",
+    name: "DevOps & Languages",
     barGradient: "linear-gradient(90deg, #8b5cf6, #c4b5fd)",
     borderClass: "border-violet-500/15",
     labelClass: "text-violet-400",
     skills: [
-      { name: "Docker", level: 74 },
-      { name: "AWS", level: 70 },
+      { name: "Docker & CI/CD", level: 75 },
+      { name: "C & C++", level: 78 },
+      { name: "Python", level: 85 },
       { name: "Git & GitHub", level: 92 },
-      { name: "Postman", level: 87 },
-      { name: "C++", level: 76 },
     ],
   },
 ];
 
 const ALL_TECHS = [
-  "HTML", "CSS", "JavaScript", "TypeScript", "React", "Next.js",
-  "Tailwind CSS", "Bootstrap", "Node.js", "Express.js", "MongoDB",
-  "Mongoose", "REST APIs", "JWT", "LangChain", "Google Gemini API",
-  "RAG", "Pinecone", "Docker", "AWS", "Git", "GitHub", "Postman", "C++","Redis","kafka"
+  "HTML", "CSS", "JavaScript", "React.js", "Redux", "Bootstrap",
+  "Node.js", "Express.js", "RESTful APIs", "Socket.IO", "MongoDB", "Mongoose",
+  "Redis", "Apache Kafka", "Prompt Engineering", "RAG", "Agentic AI", "LangChain",
+  "Pinecone", "Embeddings", "Context Engineering", "AI Agents", "Google Gemini API",
+  "Python", "NumPy", "Pandas", "Matplotlib", "Seaborn", "Docker", "CI/CD",
+  "C", "C++", "Git", "GitHub", "VS Code", "Postman", "Antigravity IDE",
+  "OOPs", "DSA", "DBMS", "Operating Systems", "Computer Networks"
 ];
 
 function Skills() {
@@ -731,10 +731,10 @@ function Skills() {
 const PROJECTS = [
   {
     title: "AI Resume Analyzer",
-    desc: "Intelligent resume analysis powered by Google Gemini & LangChain. Extracts skills, matches job descriptions, and generates tailored improvement recommendations using a multi-stage RAG pipeline with semantic vector search.",
+    desc: "AI-powered resume evaluation platform using RAG architecture (LangChain + Pinecone + Google Gemini API) delivering ATS scoring, skill-gap analysis, and personalized recommendations. Reduced feedback generation time to under 5 seconds using vector embeddings for semantic search across 100+ resume chunks.",
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&h=500&fit=crop&auto=format",
-    tags: ["Next.js", "LangChain", "Gemini API", "Pinecone", "MongoDB", "Tailwind"],
-    github: "#",
+    tags: ["LangChain", "Pinecone", "Google Gemini API", "RAG", "Vector Embeddings", "Node.js", "React.js"],
+    github: "https://github.com/sandhya8595",
     demo: "https://ai-resume-analyser-gen-ai.onrender.com",
     featured: true,
     accentBorder: "hover:border-purple-500/40",
@@ -744,10 +744,10 @@ const PROJECTS = [
   },
   {
     title: "RouteFlow",
-    desc: "Real-time bus tracking system with live GPS updates, WebSocket-powered route feeds, predicted arrival times, and an interactive map. Handles 1000+ concurrent connections with sub-second latency.",
+    desc: "MERN Stack-based real-time bus tracking web app supporting 50+ routes, enabling commuters to view live bus locations on a map, check estimated arrival time (ETA), and find buses by source location, even between stops. Designed and integrated RESTful APIs for Driver, User, and Admin modules, reducing frontend data fetch time by 40%.",
     image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=900&h=500&fit=crop&auto=format",
-    tags: ["React", "Node.js", "Socket.io", "MongoDB", "Express", "Maps API"],
-    github: "#",
+    tags: ["MERN Stack", "Socket.IO", "React.js", "Node.js", "Express.js", "MongoDB", "RESTful APIs"],
+    github: "https://github.com/sandhya8595",
     demo: "#",
     featured: false,
     accentBorder: "hover:border-cyan-500/40",
@@ -756,11 +756,11 @@ const PROJECTS = [
     btnGradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
   },
   {
-    title: "StayFlow — Airbnb Clone",
-    desc: "Production-grade accommodation platform with host & guest flows, real-time availability calendars, secure Stripe payments, image hosting on Cloudinary, and a review system. JWT + refresh token auth.",
+    title: "Airbnb Clone",
+    desc: "Developed a full-stack property rental platform (MERN) with JWT-based authentication, location-aware search, and booking management for 100+ mock listings. Built 10+ RESTful API endpoints handling CRUD operations for users, properties, and bookings.",
     image: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&h=500&fit=crop&auto=format",
-    tags: ["React", "Node.js", "MongoDB", "Express", "JWT", "Cloudinary", "Stripe"],
-    github: "#",
+    tags: ["MERN Stack", "React.js", "Node.js", "Express.js", "MongoDB", "JWT Auth", "RESTful APIs"],
+    github: "https://github.com/sandhya8595",
     demo: "https://airbnb-project-2-1npu.onrender.com",
     featured: false,
     accentBorder: "hover:border-blue-500/40",
@@ -856,25 +856,25 @@ function Projects() {
 // ── Education ────────────────────────────────────────────────
 const EDUCATION = [
   {
-    degree: "B.Tech in Computer Science",
-    institution: "Your University Name",
-    period: "2020 – 2024",
-    desc: "Focused on advanced data structures, full-stack web development, and artificial intelligence. Actively participated in hackathons.",
-    cgpa: "CGPA: 8.57",
+    degree: "B.Tech in Computer Science & Engineering (AIML)",
+    institution: "KCC Institute of Technology & Management, Greater Noida",
+    period: "2023 – 2027",
+    desc: "Specializing in Artificial Intelligence and Machine Learning. Actively building full-stack web applications and AI-powered platforms using LangChain, RAG, and Gemini API.",
+    cgpa: "Current CGPA: 8.84",
   },
   {
-    degree: "Class 12th (Senior Secondary)",
-    institution: "Your School Name",
-    period: "2019 – 2020",
-    desc: "Science stream with core subjects: Physics, Chemistry, and Mathematics.",
+    degree: "Senior Secondary Education (Class 12th)",
+    institution: "SBMIC, Fatehpur",
+    period: "2022",
+    desc: "Completed Class 12th with a focus on science and mathematics.",
     cgpa: "Percentage: 87%",
   },
   {
-    degree: "Class 10th (Secondary)",
-    institution: "Your School Name",
-    period: "2017 – 2018",
-    desc: "General secondary education with a strong foundation in science and mathematics.",
-    cgpa: "Percentage : 85%",
+    degree: "Secondary Education (Class 10th)",
+    institution: "SBMIC, Fatehpur",
+    period: "2020",
+    desc: "Completed Class 10th with a strong foundation in science and mathematics.",
+    cgpa: "Percentage: 85%",
   },
 ];
 
@@ -954,27 +954,27 @@ const ACHIEVEMENTS = [
     stat: "200+",
     label: "Problems Solved",
     title: "LeetCode",
-    desc: "200+ challenges across arrays, trees, graphs, DP, and system design — consistently ranked in the top 15%.",
+    desc: "Solved 200+ Data Structures & Algorithms problems on LeetCode, covering arrays, trees, graphs, and dynamic programming.",
     borderClass: "border-yellow-500/15 hover:border-yellow-500/35",
     statColor: "text-yellow-400",
     glowColor: "rgba(234,179,8,0.15)",
   },
   {
     emoji: "⭐",
-    stat: "5★",
+    stat: "4★",
     label: "HackerRank Rating",
     title: "Problem Solving",
-    desc: "5-star certified in Problem Solving and Data Structures. Gold badge in C++ and Java algorithms.",
+    desc: "Achieved a 4-star rating in Problem Solving, demonstrating strong analytical skills and proficiency in algorithms.",
     borderClass: "border-cyan-500/15 hover:border-cyan-500/35",
     statColor: "text-cyan-400",
     glowColor: "rgba(6,182,212,0.15)",
   },
   {
     emoji: "🎯",
-    stat: "A+",
-    label: "DSA Certificate",
-    title: "Algorithms Expert",
-    desc: "Completed a rigorous Data Structures & Algorithms specialization with distinction. Deep understanding of time-space complexity.",
+    stat: "GFG",
+    label: "Coding Practice",
+    title: "GeeksforGeeks",
+    desc: "Actively practice coding and problem-solving on GeeksforGeeks (GFG) and other competitive coding platforms.",
     borderClass: "border-purple-500/15 hover:border-purple-500/35",
     statColor: "text-purple-400",
     glowColor: "rgba(124,58,237,0.15)",
@@ -984,7 +984,7 @@ const ACHIEVEMENTS = [
     stat: "100+",
     label: "GitHub Contributions",
     title: "Open Source",
-    desc: "100+ contributions across public repositories. RAG pipeline templates adopted by developers worldwide.",
+    desc: "100+ contributions across public repositories, including AI agent templates and full-stack MERN projects.",
     borderClass: "border-blue-500/15 hover:border-blue-500/35",
     statColor: "text-blue-400",
     glowColor: "rgba(59,130,246,0.15)",
@@ -1084,7 +1084,8 @@ function Contact() {
               <div className="space-y-4 mb-9">
                 {[
                   { icon: Mail, label: "Email", value: "isandhya891@gmail.com" },
-                  { icon: MapPin, label: "Location", value: "Greater Noida, Uttar Pradesh " },
+                  { icon: Phone, label: "Phone", value: "+918595451116" },
+                  { icon: MapPin, label: "Location", value: "Greater Noida, Uttar Pradesh, India" },
                   { icon: Briefcase, label: "Availability", value: "Open to opportunities" },
                 ].map(({ icon: Icon, label, value }) => (
                   <div key={label} className="flex items-center gap-4">
@@ -1105,10 +1106,10 @@ function Contact() {
                 </p>
                 <div className="flex gap-3">
                   {[
-                    { icon: Github, label: "GitHub", href: "#", hoverClass: "hover:border-slate-400/30 hover:text-slate-300" },
-                    { icon: Linkedin, label: "LinkedIn", href: "#", hoverClass: "hover:border-blue-500/40 hover:text-blue-400" },
+                    { icon: Github, label: "GitHub", href: "https://github.com/sandhya8595", hoverClass: "hover:border-slate-400/30 hover:text-slate-300" },
+                    { icon: Linkedin, label: "LinkedIn", href: "https://www.linkedin.com/in/sandhya-lodhi", hoverClass: "hover:border-blue-500/40 hover:text-blue-400" },
                     { icon: Twitter, label: "Twitter", href: "#", hoverClass: "hover:border-sky-500/40 hover:text-sky-400" },
-                    { icon: Terminal, label: "LeetCode", href: "#", hoverClass: "hover:border-yellow-500/40 hover:text-yellow-400" },
+                    { icon: Terminal, label: "LeetCode", href: "https://leetcode.com/sandhya8595", hoverClass: "hover:border-yellow-500/40 hover:text-yellow-400" },
                     { icon: Mail, label: "Email", href: "mailto:isandhya891@gmail.com", hoverClass: "hover:border-red-500/40 hover:text-red-400" },
                   ].map(({ icon: Icon, label, href, hoverClass }) => (
                     <motion.a
@@ -1231,8 +1232,8 @@ function Footer() {
 
         <div className="flex gap-4 items-center">
           {[
-            { Icon: Github, href: "#" },
-            { Icon: Linkedin, href: "#" },
+            { Icon: Github, href: "https://github.com/sandhya8595" },
+            { Icon: Linkedin, href: "https://www.linkedin.com/in/sandhya-lodhi" },
             { Icon: Twitter, href: "#" },
             { Icon: Mail, href: "mailto:isandhya891@gmail.com" }
           ].map(({ Icon, href }, i) => (
