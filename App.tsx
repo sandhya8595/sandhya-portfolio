@@ -192,8 +192,10 @@ function Navbar({ toggleTheme, theme }: { toggleTheme: () => void, theme: string
             </button>
           ))}
           <motion.a
-            href="/Sandhya_resume.pdf"
-            download="Sandhya_resume.pdf"
+            href="/Sandhya_Lodhi_Resume.pdf?v=2"
+            download="Sandhya_Lodhi_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.04, boxShadow: "0 0 24px rgba(124,58,237,0.45)" }}
             whileTap={{ scale: 0.97 }}
             className="ml-3 px-4 py-2 text-sm font-semibold rounded-xl text-white flex items-center gap-1.5"
@@ -228,8 +230,10 @@ function Navbar({ toggleTheme, theme }: { toggleTheme: () => void, theme: string
             </button>
           ))}
           <a
-            href="/Sandhya_resume.pdf"
-            download="Sandhya_resume.pdf"
+            href="/Sandhya_Lodhi_Resume.pdf?v=2"
+            download="Sandhya_Lodhi_Resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-2 px-4 py-3 text-sm font-semibold rounded-xl text-white flex items-center gap-2"
             style={{ background: "linear-gradient(135deg, #7c3aed, #3b82f6)" }}
           >
@@ -353,8 +357,10 @@ function Hero() {
               <Mail size={15} /> Contact Me
             </motion.button>
             <motion.a
-              href="/Sandhya_resume.pdf"
-              download="Sandhya_resume.pdf"
+              href="/Sandhya_Lodhi_Resume.pdf?v=2"
+              download="Sandhya_Lodhi_Resume.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.97 }}
               className="px-6 py-3.5 rounded-xl border border-purple-500/30 text-purple-300 font-semibold flex items-center gap-2 text-sm hover:bg-purple-500/10 transition-all"
@@ -730,6 +736,19 @@ function Skills() {
 // ── Projects ──────────────────────────────────────────────────
 const PROJECTS = [
   {
+    title: "CollabSphere — Enterprise Collaboration Platform",
+    desc: "A feature-rich, real-time collaborative workspace built for enterprise teams. Supports multi-user Kanban boards with drag-and-drop, live document editing, instant messaging with thread replies, video conferencing rooms, role-based access control, and activity dashboards — all in a sleek, dark-first UI powered by React, Redux, Socket.IO, and Node.js.",
+    image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=900&h=500&fit=crop&auto=format",
+    tags: ["React.js", "Redux", "Socket.IO", "Node.js", "Express.js", "MongoDB", "Real-time", "WebRTC"],
+    github: "https://github.com/sandhya8595",
+    demo: "https://collabsphere-collaborative-workspace-and.onrender.com",
+    featured: true,
+    accentBorder: "hover:border-violet-500/40",
+    accentGlow: "rgba(139,92,246,0.28)",
+    tagClass: "bg-violet-500/10 text-violet-300 border-violet-500/20",
+    btnGradient: "linear-gradient(135deg, #6d28d9, #a78bfa)",
+  },
+  {
     title: "AI Resume Analyzer",
     desc: "AI-powered resume evaluation platform using RAG architecture (LangChain + Pinecone + Google Gemini API) delivering ATS scoring, skill-gap analysis, and personalized recommendations. Reduced feedback generation time to under 5 seconds using vector embeddings for semantic search across 100+ resume chunks.",
     image: "https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=900&h=500&fit=crop&auto=format",
@@ -741,19 +760,6 @@ const PROJECTS = [
     accentGlow: "rgba(124,58,237,0.25)",
     tagClass: "bg-purple-500/10 text-purple-300 border-purple-500/20",
     btnGradient: "linear-gradient(135deg, #7c3aed, #3b82f6)",
-  },
-  {
-    title: "RouteFlow",
-    desc: "MERN Stack-based real-time bus tracking web app supporting 50+ routes, enabling commuters to view live bus locations on a map, check estimated arrival time (ETA), and find buses by source location, even between stops. Designed and integrated RESTful APIs for Driver, User, and Admin modules, reducing frontend data fetch time by 40%.",
-    image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=900&h=500&fit=crop&auto=format",
-    tags: ["MERN Stack", "Socket.IO", "React.js", "Node.js", "Express.js", "MongoDB", "RESTful APIs"],
-    github: "https://github.com/sandhya8595",
-    demo: "#",
-    featured: false,
-    accentBorder: "hover:border-cyan-500/40",
-    accentGlow: "rgba(6,182,212,0.22)",
-    tagClass: "bg-cyan-500/10 text-cyan-300 border-cyan-500/20",
-    btnGradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
   },
   {
     title: "Airbnb Clone",
@@ -768,9 +774,31 @@ const PROJECTS = [
     tagClass: "bg-blue-500/10 text-blue-300 border-blue-500/20",
     btnGradient: "linear-gradient(135deg, #2563eb, #3b82f6)",
   },
+  {
+    title: "RouteFlow",
+    desc: "MERN Stack-based real-time bus tracking web app supporting 50+ routes, enabling commuters to view live bus locations on a map, check estimated arrival time (ETA), and find buses by source location, even between stops. Designed and integrated RESTful APIs for Driver, User, and Admin modules, reducing frontend data fetch time by 40%.",
+    image: "https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=900&h=500&fit=crop&auto=format",
+    tags: ["MERN Stack", "Socket.IO", "React.js", "Node.js", "Express.js", "MongoDB", "RESTful APIs"],
+    github: "https://github.com/sandhya8595",
+    demo: "#",
+    featured: false,
+    accentBorder: "hover:border-cyan-500/40",
+    accentGlow: "rgba(6,182,212,0.22)",
+    tagClass: "bg-cyan-500/10 text-cyan-300 border-cyan-500/20",
+    btnGradient: "linear-gradient(135deg, #0891b2, #06b6d4)",
+  },
 ];
 
 function Projects() {
+  const collabFeatures = [
+    { icon: "⚡", label: "Real-time Sync", desc: "Instant updates via Socket.IO" },
+    { icon: "📋", label: "Kanban Boards", desc: "Drag-and-drop task management" },
+    { icon: "💬", label: "Live Chat", desc: "Threaded messaging & reactions" },
+    { icon: "🎥", label: "Video Rooms", desc: "WebRTC powered conferencing" },
+    { icon: "🔒", label: "RBAC Auth", desc: "Role-based access control" },
+    { icon: "📊", label: "Analytics", desc: "Team activity dashboards" },
+  ];
+
   return (
     <section id="projects" className="py-28 px-6">
       <div className="max-w-7xl mx-auto">
@@ -780,8 +808,160 @@ function Projects() {
           subtitle="Handpicked projects that demonstrate the full arc from idea to shipped, AI-powered product."
         />
 
+        {/* ── CollabSphere Spotlight ─────────────────────────────── */}
+        <FadeIn delay={0} className="mb-12">
+          <motion.div
+            whileHover={{ boxShadow: "0 40px 120px rgba(139,92,246,0.35)" }}
+            transition={{ duration: 0.4 }}
+            className="relative rounded-3xl overflow-hidden border border-violet-500/25 hover:border-violet-500/50 transition-all duration-500"
+          >
+            {/* Background image + gradient overlay */}
+            <div className="absolute inset-0">
+              <img
+                src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1600&h=700&fit=crop&auto=format"
+                alt="CollabSphere — Enterprise Collaboration Platform"
+                className="w-full h-full object-cover opacity-25"
+              />
+              <div
+                className="absolute inset-0"
+                style={{
+                  background:
+                    "linear-gradient(135deg, rgba(10,5,30,0.97) 0%, rgba(30,10,60,0.92) 50%, rgba(10,20,50,0.95) 100%)",
+                }}
+              />
+              {/* Animated glow orbs */}
+              <motion.div
+                animate={{ scale: [1, 1.3, 1], opacity: [0.2, 0.4, 0.2] }}
+                transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
+                className="absolute top-0 right-0 w-96 h-96 rounded-full blur-3xl"
+                style={{ background: "radial-gradient(circle, rgba(139,92,246,0.5) 0%, transparent 70%)" }}
+              />
+              <motion.div
+                animate={{ scale: [1, 1.2, 1], opacity: [0.15, 0.3, 0.15] }}
+                transition={{ duration: 7, repeat: Infinity, ease: "easeInOut", delay: 2 }}
+                className="absolute bottom-0 left-0 w-72 h-72 rounded-full blur-3xl"
+                style={{ background: "radial-gradient(circle, rgba(59,130,246,0.4) 0%, transparent 70%)" }}
+              />
+            </div>
+
+            {/* Content */}
+            <div className="relative z-10 p-10 md:p-14">
+              <div className="flex flex-col lg:flex-row lg:items-center gap-10">
+                {/* Left – text */}
+                <div className="flex-1">
+                  <div className="flex items-center gap-3 mb-5">
+                    <span className="px-3 py-1 rounded-full bg-violet-500/20 border border-violet-500/35 text-[11px] font-bold text-violet-300 tracking-widest uppercase">
+                      ✦ Spotlight Project
+                    </span>
+                    <span className="px-3 py-1 rounded-full bg-green-500/15 border border-green-500/25 text-[11px] font-bold text-green-400 tracking-widest uppercase flex items-center gap-1.5">
+                      <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
+                      Live on Render
+                    </span>
+                  </div>
+
+                  <h3
+                    className="text-3xl md:text-4xl font-extrabold mb-4 leading-tight bg-clip-text text-transparent"
+                    style={{ backgroundImage: "linear-gradient(135deg, #c4b5fd 0%, #a78bfa 40%, #60a5fa 100%)" }}
+                  >
+                    CollabSphere
+                  </h3>
+                  <p className="text-base text-violet-200/70 font-medium mb-2 tracking-wide">
+                    Enterprise Collaboration Platform
+                  </p>
+                  <p className="text-muted-foreground leading-relaxed mb-8 max-w-xl">
+                    A production-ready, real-time collaborative workspace that brings teams together.
+                    Built with <span className="text-violet-300 font-semibold">React + Redux</span> on the frontend
+                    and <span className="text-blue-300 font-semibold">Node.js + Socket.IO</span> on the backend,
+                    it delivers a seamless enterprise-grade experience — think Slack + Notion + Trello,
+                    all in one dark-first, beautifully designed interface.
+                  </p>
+
+                  {/* Stats row */}
+                  <div className="flex flex-wrap gap-8 mb-8">
+                    {[
+                      { value: "Real-time", label: "Multi-user sync" },
+                      { value: "6+", label: "Core modules" },
+                      { value: "RBAC", label: "Auth system" },
+                      { value: "WebRTC", label: "Video calls" },
+                    ].map(({ value, label }) => (
+                      <div key={label}>
+                        <div
+                          className="text-2xl font-extrabold bg-clip-text text-transparent"
+                          style={{ backgroundImage: "linear-gradient(135deg, #c4b5fd, #60a5fa)" }}
+                        >
+                          {value}
+                        </div>
+                        <div className="text-xs text-muted-foreground mt-0.5 font-medium">{label}</div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Tech tags */}
+                  <div className="flex flex-wrap gap-2 mb-9">
+                    {["React.js", "Redux", "Socket.IO", "Node.js", "Express.js", "MongoDB", "WebRTC", "Real-time"].map((tag) => (
+                      <span
+                        key={tag}
+                        className="px-3 py-1 rounded-lg bg-violet-500/10 border border-violet-500/20 text-[12px] font-semibold text-violet-300"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
+
+                  {/* CTA buttons */}
+                  <div className="flex flex-wrap gap-4">
+                    <motion.a
+                      href="https://collabsphere-collaborative-workspace-and.onrender.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.06, boxShadow: "0 0 40px rgba(139,92,246,0.7)" }}
+                      whileTap={{ scale: 0.97 }}
+                      className="px-7 py-3.5 rounded-xl text-white font-bold flex items-center gap-2.5 text-sm"
+                      style={{ background: "linear-gradient(135deg, #6d28d9, #7c3aed, #60a5fa)" }}
+                    >
+                      <ExternalLink size={15} /> Launch CollabSphere
+                    </motion.a>
+                    <motion.a
+                      href="https://github.com/sandhya8595"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      whileHover={{ scale: 1.05 }}
+                      whileTap={{ scale: 0.97 }}
+                      className="px-7 py-3.5 rounded-xl border border-violet-500/30 text-violet-300 font-bold flex items-center gap-2.5 text-sm hover:bg-violet-500/10 transition-all"
+                    >
+                      <Github size={15} /> View Code
+                    </motion.a>
+                  </div>
+                </div>
+
+                {/* Right – feature grid */}
+                <div className="lg:w-[380px] flex-shrink-0">
+                  <div className="grid grid-cols-2 gap-3">
+                    {collabFeatures.map((feat, i) => (
+                      <motion.div
+                        key={feat.label}
+                        initial={{ opacity: 0, y: 20 }}
+                        whileInView={{ opacity: 1, y: 0 }}
+                        viewport={{ once: true }}
+                        transition={{ delay: i * 0.08 }}
+                        whileHover={{ y: -4, scale: 1.03 }}
+                        className="p-4 rounded-2xl bg-white/[0.04] border border-violet-500/15 hover:border-violet-500/35 transition-all duration-300 backdrop-blur-sm"
+                      >
+                        <div className="text-2xl mb-2">{feat.icon}</div>
+                        <div className="text-sm font-bold text-foreground mb-0.5">{feat.label}</div>
+                        <div className="text-xs text-muted-foreground">{feat.desc}</div>
+                      </motion.div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+        </FadeIn>
+
+        {/* ── Other Projects Grid ────────────────────────────────── */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {PROJECTS.map((proj, i) => (
+          {PROJECTS.filter((p) => p.title !== "CollabSphere — Enterprise Collaboration Platform").map((proj, i) => (
             <FadeIn key={proj.title} delay={i * 0.15}>
               <motion.div
                 whileHover={{ y: -12, scale: 1.02, boxShadow: `0 30px 80px ${proj.accentGlow}` }}
@@ -830,19 +1010,30 @@ function Projects() {
                     <motion.a
                       whileHover={{ scale: 1.04 }}
                       href={proj.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="flex-1 py-2.5 rounded-xl bg-black/[0.05] dark:bg-white/[0.05] border border-black/[0.09] dark:border-white/[0.09] text-sm font-semibold text-center flex items-center justify-center gap-2 hover:bg-black/[0.1] dark:bg-white/[0.1] transition-all"
                     >
                       <Github size={14} /> GitHub
                     </motion.a>
-                    <motion.a
-                      whileHover={{ scale: 1.04 }}
-                      href={proj.demo}
-                      className="flex-1 py-2.5 rounded-xl text-sm font-semibold text-center flex items-center justify-center gap-2 text-white transition-all"
-                      style={{ background: proj.btnGradient }}
-                    >
-                      <ExternalLink size={14} /> Live Demo
-                    </motion.a>
+                    {proj.demo === "#" ? (
+                      <span className="flex-1 py-2.5 rounded-xl text-sm font-semibold text-center flex items-center justify-center gap-2 text-muted-foreground bg-black/[0.05] dark:bg-white/[0.05] border border-black/[0.09] dark:border-white/[0.09] opacity-60 cursor-not-allowed select-none">
+                        <ExternalLink size={14} /> Coming Soon
+                      </span>
+                    ) : (
+                      <motion.a
+                        whileHover={{ scale: 1.04 }}
+                        href={proj.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 py-2.5 rounded-xl text-sm font-semibold text-center flex items-center justify-center gap-2 text-white transition-all"
+                        style={{ background: proj.btnGradient }}
+                      >
+                        <ExternalLink size={14} /> Live Demo
+                      </motion.a>
+                    )}
                   </div>
+
                 </div>
               </motion.div>
             </FadeIn>
