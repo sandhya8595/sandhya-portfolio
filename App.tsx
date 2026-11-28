@@ -27,7 +27,7 @@ import {
   Phone,
 } from "lucide-react";
 
-// ── Typing Animation ──────────────────────────────────────────
+// â”€â”€ Typing Animation â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function useTypingAnimation(texts: string[], speed = 80, pause = 2200) {
   const [textIdx, setTextIdx] = useState(0);
   const [charIdx, setCharIdx] = useState(0);
@@ -54,7 +54,7 @@ function useTypingAnimation(texts: string[], speed = 80, pause = 2200) {
   return texts[textIdx].slice(0, charIdx);
 }
 
-// ── Fade-In Wrapper ───────────────────────────────────────────
+// â”€â”€ Fade-In Wrapper â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function FadeIn({
   children,
   delay = 0,
@@ -90,7 +90,7 @@ function FadeIn({
   );
 }
 
-// ── Section Heading ───────────────────────────────────────────
+// â”€â”€ Section Heading â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function SectionHeading({
   label,
   title,
@@ -125,7 +125,7 @@ function SectionHeading({
   );
 }
 
-// ── Navbar ────────────────────────────────────────────────────
+// â”€â”€ Navbar â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const NAV_LINKS = [
   "Home",
   "About",
@@ -192,7 +192,7 @@ function Navbar({ toggleTheme, theme }: { toggleTheme: () => void, theme: string
             </button>
           ))}
           <motion.a
-            href="/Sandhya_Lodhi_Resume.pdf?v=2"
+            href="/Sandhya_Lodhi_Resume.pdf?v=3"
             download="Sandhya_Lodhi_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
@@ -230,7 +230,7 @@ function Navbar({ toggleTheme, theme }: { toggleTheme: () => void, theme: string
             </button>
           ))}
           <a
-            href="/Sandhya_Lodhi_Resume.pdf?v=2"
+            href="/Sandhya_Lodhi_Resume.pdf?v=3"
             download="Sandhya_Lodhi_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
@@ -245,7 +245,7 @@ function Navbar({ toggleTheme, theme }: { toggleTheme: () => void, theme: string
   );
 }
 
-// ── Hero ──────────────────────────────────────────────────────
+// â”€â”€ Hero â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function Hero() {
   const titles = [
     "Full Stack Developer",
@@ -357,7 +357,7 @@ function Hero() {
               <Mail size={15} /> Contact Me
             </motion.button>
             <motion.a
-              href="/Sandhya_Lodhi_Resume.pdf?v=2"
+              href="/Sandhya_Lodhi_Resume.pdf?v=3"
               download="Sandhya_Lodhi_Resume.pdf"
               target="_blank"
               rel="noopener noreferrer"
@@ -422,7 +422,7 @@ function Hero() {
             <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-2 border-black/10 dark:border-white/10 shadow-2xl">
               <img
                 src="/profile.jpg"
-                alt="Sandhya Lodhi — Full Stack Developer & AI Engineer"
+                alt="Sandhya Lodhi â€” Full Stack Developer & AI Engineer"
                 className="w-full h-full object-cover"
                 style={{ objectPosition: "center 30%" }}
               />
@@ -440,7 +440,7 @@ function Hero() {
               transition={{ duration: 3.2, repeat: Infinity, ease: "easeInOut" }}
               className="absolute -top-5 -right-6 px-3.5 py-2 rounded-2xl backdrop-blur-xl border border-black/15 dark:border-white/15 bg-black/[0.08] dark:bg-white/[0.08] text-xs font-bold text-cyan-300 shadow-lg"
             >
-              ✦ AI Engineer
+              âœ¦ AI Engineer
             </motion.div>
             <motion.div
               animate={{ y: [7, -7, 7] }}
@@ -471,7 +471,7 @@ function Hero() {
   );
 }
 
-// ── About ─────────────────────────────────────────────────────
+// â”€â”€ About â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const ABOUT_CARDS = [
   {
     icon: Code2,
@@ -506,7 +506,7 @@ const ABOUT_CARDS = [
   {
     icon: TrendingUp,
     title: "Continuous Learning",
-    desc: "Always exploring emerging tech — cloud architecture, AI research, developer tooling. Achieved a 4★ rating on HackerRank.",
+    desc: "Always exploring emerging tech â€” cloud architecture, AI research, developer tooling. Achieved a 4â˜… rating on HackerRank.",
     iconBg: "bg-violet-500/20 border-violet-500/30",
     iconColor: "text-violet-400",
     cardBorder: "border-violet-500/15 hover:border-violet-500/35",
@@ -560,11 +560,11 @@ function About() {
               <p className="text-muted-foreground leading-relaxed mb-4">
                 My journey in computer science began with a deep fascination for how software can
                 solve real-world problems. From building simple web pages to architecting complex,
-                AI-driven systems — the path has been relentlessly exciting.
+                AI-driven systems â€” the path has been relentlessly exciting.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Today I specialize in creating intelligent applications that harness Large Language
-                Models, vector search, and modern cloud infrastructure — while keeping user
+                Models, vector search, and modern cloud infrastructure â€” while keeping user
                 experience at the core of every architectural decision.
               </p>
             </div>
@@ -575,7 +575,7 @@ function About() {
               {[
                 { icon: MapPin, label: "Location", value: "Greater Noida, Uttar Pradesh, India" },
                 { icon: GraduationCap, label: "Education", value: "B.Tech Computer Science" },
-                { icon: Zap, label: "Status", value: "Open to Work ✦" },
+                { icon: Zap, label: "Status", value: "Open to Work âœ¦" },
               ].map(({ icon: Icon, label, value }) => (
                 <div
                   key={label}
@@ -598,7 +598,7 @@ function About() {
   );
 }
 
-// ── Skills ────────────────────────────────────────────────────
+// â”€â”€ Skills â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const SKILL_CATEGORIES = [
   {
     name: "Frontend",
@@ -733,11 +733,11 @@ function Skills() {
   );
 }
 
-// ── Projects ──────────────────────────────────────────────────
+// â”€â”€ Projects â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const PROJECTS = [
   {
-    title: "CollabSphere — Enterprise Collaboration Platform",
-    desc: "A feature-rich, real-time collaborative workspace built for enterprise teams. Supports multi-user Kanban boards with drag-and-drop, live document editing, instant messaging with thread replies, video conferencing rooms, role-based access control, and activity dashboards — all in a sleek, dark-first UI powered by React, Redux, Socket.IO, and Node.js.",
+    title: "CollabSphere â€” Enterprise Collaboration Platform",
+    desc: "A feature-rich, real-time collaborative workspace built for enterprise teams. Supports multi-user Kanban boards with drag-and-drop, live document editing, instant messaging with thread replies, video conferencing rooms, role-based access control, and activity dashboards â€” all in a sleek, dark-first UI powered by React, Redux, Socket.IO, and Node.js.",
     image: "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=900&h=500&fit=crop&auto=format",
     tags: ["React.js", "Redux", "Socket.IO", "Node.js", "Express.js", "MongoDB", "Real-time", "WebRTC"],
     github: "https://github.com/sandhya8595",
@@ -791,12 +791,12 @@ const PROJECTS = [
 
 function Projects() {
   const collabFeatures = [
-    { icon: "⚡", label: "Real-time Sync", desc: "Instant updates via Socket.IO" },
-    { icon: "📋", label: "Kanban Boards", desc: "Drag-and-drop task management" },
-    { icon: "💬", label: "Live Chat", desc: "Threaded messaging & reactions" },
-    { icon: "🎥", label: "Video Rooms", desc: "WebRTC powered conferencing" },
-    { icon: "🔒", label: "RBAC Auth", desc: "Role-based access control" },
-    { icon: "📊", label: "Analytics", desc: "Team activity dashboards" },
+    { icon: "âš¡", label: "Real-time Sync", desc: "Instant updates via Socket.IO" },
+    { icon: "ðŸ“‹", label: "Kanban Boards", desc: "Drag-and-drop task management" },
+    { icon: "ðŸ’¬", label: "Live Chat", desc: "Threaded messaging & reactions" },
+    { icon: "ðŸŽ¥", label: "Video Rooms", desc: "WebRTC powered conferencing" },
+    { icon: "ðŸ”’", label: "RBAC Auth", desc: "Role-based access control" },
+    { icon: "ðŸ“Š", label: "Analytics", desc: "Team activity dashboards" },
   ];
 
   return (
@@ -808,7 +808,7 @@ function Projects() {
           subtitle="Handpicked projects that demonstrate the full arc from idea to shipped, AI-powered product."
         />
 
-        {/* ── CollabSphere Spotlight ─────────────────────────────── */}
+        {/* â”€â”€ CollabSphere Spotlight â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <FadeIn delay={0} className="mb-12">
           <motion.div
             whileHover={{ boxShadow: "0 40px 120px rgba(139,92,246,0.35)" }}
@@ -819,7 +819,7 @@ function Projects() {
             <div className="absolute inset-0">
               <img
                 src="https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=1600&h=700&fit=crop&auto=format"
-                alt="CollabSphere — Enterprise Collaboration Platform"
+                alt="CollabSphere â€” Enterprise Collaboration Platform"
                 className="w-full h-full object-cover opacity-25"
               />
               <div
@@ -847,11 +847,11 @@ function Projects() {
             {/* Content */}
             <div className="relative z-10 p-10 md:p-14">
               <div className="flex flex-col lg:flex-row lg:items-center gap-10">
-                {/* Left – text */}
+                {/* Left â€“ text */}
                 <div className="flex-1">
                   <div className="flex items-center gap-3 mb-5">
                     <span className="px-3 py-1 rounded-full bg-violet-500/20 border border-violet-500/35 text-[11px] font-bold text-violet-300 tracking-widest uppercase">
-                      ✦ Spotlight Project
+                      âœ¦ Spotlight Project
                     </span>
                     <span className="px-3 py-1 rounded-full bg-green-500/15 border border-green-500/25 text-[11px] font-bold text-green-400 tracking-widest uppercase flex items-center gap-1.5">
                       <span className="w-1.5 h-1.5 rounded-full bg-green-400 animate-pulse" />
@@ -872,7 +872,7 @@ function Projects() {
                     A production-ready, real-time collaborative workspace that brings teams together.
                     Built with <span className="text-violet-300 font-semibold">React + Redux</span> on the frontend
                     and <span className="text-blue-300 font-semibold">Node.js + Socket.IO</span> on the backend,
-                    it delivers a seamless enterprise-grade experience — think Slack + Notion + Trello,
+                    it delivers a seamless enterprise-grade experience â€” think Slack + Notion + Trello,
                     all in one dark-first, beautifully designed interface.
                   </p>
 
@@ -934,7 +934,7 @@ function Projects() {
                   </div>
                 </div>
 
-                {/* Right – feature grid */}
+                {/* Right â€“ feature grid */}
                 <div className="lg:w-[380px] flex-shrink-0">
                   <div className="grid grid-cols-2 gap-3">
                     {collabFeatures.map((feat, i) => (
@@ -959,9 +959,9 @@ function Projects() {
           </motion.div>
         </FadeIn>
 
-        {/* ── Other Projects Grid ────────────────────────────────── */}
+        {/* â”€â”€ Other Projects Grid â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€ */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {PROJECTS.filter((p) => p.title !== "CollabSphere — Enterprise Collaboration Platform").map((proj, i) => (
+          {PROJECTS.filter((p) => p.title !== "CollabSphere â€” Enterprise Collaboration Platform").map((proj, i) => (
             <FadeIn key={proj.title} delay={i * 0.15}>
               <motion.div
                 whileHover={{ y: -12, scale: 1.02, boxShadow: `0 30px 80px ${proj.accentGlow}` }}
@@ -970,7 +970,7 @@ function Projects() {
               >
                 {proj.featured && (
                   <div className="absolute top-4 left-4 z-10 px-2.5 py-1 rounded-full bg-purple-500/20 border border-purple-500/30 text-[11px] font-bold text-purple-300 backdrop-blur">
-                    ✦ Featured
+                    âœ¦ Featured
                   </div>
                 )}
 
@@ -1044,12 +1044,12 @@ function Projects() {
   );
 }
 
-// ── Education ────────────────────────────────────────────────
+// â”€â”€ Education â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const EDUCATION = [
   {
     degree: "B.Tech in Computer Science & Engineering (AIML)",
     institution: "KCC Institute of Technology & Management, Greater Noida",
-    period: "2023 – 2027",
+    period: "2023 â€“ 2027",
     desc: "Specializing in Artificial Intelligence and Machine Learning. Actively building full-stack web applications and AI-powered platforms using LangChain, RAG, and Gemini API.",
     cgpa: "Current CGPA: 8.84",
   },
@@ -1138,10 +1138,10 @@ function Education() {
   );
 }
 
-// ── Achievements ──────────────────────────────────────────────
+// â”€â”€ Achievements â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 const ACHIEVEMENTS = [
   {
-    emoji: "🏆",
+    emoji: "ðŸ†",
     stat: "200+",
     label: "Problems Solved",
     title: "LeetCode",
@@ -1151,8 +1151,8 @@ const ACHIEVEMENTS = [
     glowColor: "rgba(234,179,8,0.15)",
   },
   {
-    emoji: "⭐",
-    stat: "4★",
+    emoji: "â­",
+    stat: "4â˜…",
     label: "HackerRank Rating",
     title: "Problem Solving",
     desc: "Achieved a 4-star rating in Problem Solving, demonstrating strong analytical skills and proficiency in algorithms.",
@@ -1161,7 +1161,7 @@ const ACHIEVEMENTS = [
     glowColor: "rgba(6,182,212,0.15)",
   },
   {
-    emoji: "🎯",
+    emoji: "ðŸŽ¯",
     stat: "GFG",
     label: "Coding Practice",
     title: "GeeksforGeeks",
@@ -1171,7 +1171,7 @@ const ACHIEVEMENTS = [
     glowColor: "rgba(124,58,237,0.15)",
   },
   {
-    emoji: "🚀",
+    emoji: "ðŸš€",
     stat: "100+",
     label: "GitHub Contributions",
     title: "Open Source",
@@ -1233,7 +1233,7 @@ function Achievements() {
   );
 }
 
-// ── Contact ───────────────────────────────────────────────────
+// â”€â”€ Contact â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function Contact() {
   const [form, setForm] = useState({ name: "", email: "", subject: "", message: "" });
   const [sent, setSent] = useState(false);
@@ -1268,7 +1268,7 @@ function Contact() {
               <h3 className="text-2xl font-bold text-foreground mb-4">Get in Touch</h3>
               <p className="text-muted-foreground leading-relaxed mb-9">
                 I&apos;m currently open to full-time roles, contract work, and interesting
-                collaborations. Whether you have a project in mind or just want to say hi —
+                collaborations. Whether you have a project in mind or just want to say hi â€”
                 let&apos;s talk.
               </p>
 
@@ -1379,7 +1379,7 @@ function Contact() {
                 style={{ background: "linear-gradient(135deg, #7c3aed, #3b82f6)" }}
               >
                 {sent ? (
-                  "✓ Message Sent!"
+                  "âœ“ Message Sent!"
                 ) : sending ? (
                   "Sending..."
                 ) : (
@@ -1396,7 +1396,7 @@ function Contact() {
   );
 }
 
-// ── Footer ────────────────────────────────────────────────────
+// â”€â”€ Footer â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 function Footer() {
   return (
     <footer className="py-10 px-6 border-t border-white/[0.05]">
@@ -1415,9 +1415,9 @@ function Footer() {
         </button>
 
         <p className="text-sm text-muted-foreground">
-          Designed & built with ♥ by{" "}
+          Designed & built with â™¥ by{" "}
           <span className="text-purple-400 font-semibold">Sandhya Lodhi</span>
-          {" · "}
+          {" Â· "}
           {new Date().getFullYear()}
         </p>
 
@@ -1443,7 +1443,7 @@ function Footer() {
   );
 }
 
-// ── App ───────────────────────────────────────────────────────
+// â”€â”€ App â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
 export default function App() {
   const [theme, setTheme] = useState("dark");
 
@@ -1474,3 +1474,4 @@ export default function App() {
     </div>
   );
 }
+
