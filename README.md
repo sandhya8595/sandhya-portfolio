@@ -105,7 +105,6 @@ http://localhost:3000
 # 🚀 Future Enhancements
 
 - Dark/Light theme toggle
-- Blog section
 - Project filtering and search
 - Interactive project case studies
 - AI-powered chatbot assistant
